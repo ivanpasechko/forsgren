@@ -1,0 +1,9 @@
+endpoint       = "https://proxmox.example.invalid:8006/"
+node_name      = "pve"
+vm_id          = 900
+template_id    = 800
+bridge         = "vmbr0"
+datastore      = "local-lvm"
+ip_cidr        = "192.0.2.10/24"
+gateway        = "192.0.2.1"
+ssh_public_key = "REPLACE_WITH_PUBLIC_KEY"

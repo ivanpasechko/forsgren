@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.tfstate*
+.terraform/
+*.tfvars
+!*.tfvars.example
+ansible/inventory.ini
+*.pem
